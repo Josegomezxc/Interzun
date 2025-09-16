@@ -1,0 +1,635 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Intercom Internet de alta velocidad para tu hogar o empresa. Planes personalizados, soporte 24/7 y tecnología de punta.">
+    <meta name="keywords" content="internet, alta velocidad, fibra óptica, planes de internet, Intercom">
+    <meta name="author" content="Intercom">
+    <title>Intercom</title>
+    <link rel="stylesheet" href="./src/output.css">
+    <!-- Google Fonts: Poppins -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <!-- AOS (Animate on Scroll) -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <!-- Swiper.js -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="images/blanco-02.webp" type="image/png">
+    <!-- Alerta de sweetalert -->
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+</head>
+<body class="bg-gray-100">
+    <!-- Navbar -->
+    <div id="menu-overlay" class="menu-overlay" onclick="toggleMenu()"></div>
+    <nav class="bg-gray-900 text-orange-500 sticky top-0 z-50 shadow-lg">
+        <div class="mx-auto px-4 py-2 flex justify-between items-center w-full max-w-screen-2xl">
+
+            <a href="#" class="flex items-center space-x-2">
+                <img src="images/interzum-01.webp" alt="Logo" class="block h-12 w-auto object-contain" style="max-height:65px;">
+            </a>
+
+            <!-- Menú Desktop -->
+            <div class="hidden md:flex space-x-6">
+                <a href="#inicio" class="hover:text-white transition">Inicio</a>
+                <a href="#planes" class="hover:text-white transition">Planes</a>
+                <a href="#beneficios" class="hover:text-white transition">Beneficios</a>
+                <a href="#intercom-tv" class="text-white animate-color-switch transition-colors duration-500">App Intercon TV</a>
+                <a href="#faq" class="hover:text-white transition">Preguntas Frecuentes</a>
+                <a href="#contacto" class="hover:text-white transition">Contacto</a>
+            </div>
+            
+            <!-- Botón Menú Mobile -->
+            <button class="md:hidden text-2xl focus:outline-none hover:text-orange-500" onclick="toggleMenu()">
+                <i class="fas fa-bars"></i>
+            </button>   
+
+            <!-- Boton de modo oscuro -->
+            <button id="theme-toggle" class="hover:text-white transition-colors duration-300">
+                <i class="fas fa-moon"></i>
+            </button>
+        </div>
+    </nav>
+    <!-- Menú Mobile Deslizante desde la Derecha -->
+    <div id="mobile-menu" class="slide-menu bg-gray-800 text-orange-500 shadow-2xl">
+        <!-- Header del menú -->
+        <div class="flex justify-between items-center p-4 border-b border-gray-700">
+            <h3 class="text-lg font-semibold text-white" style="margin-left: 25px;">Menú Intercom</h3>
+            <button onclick="toggleMenu()" class="text-2xl hover:text-white transition-colors" style="margin-right: 10px;">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        
+        <!-- Menú Mobile -->
+        <div class="flex flex-col py-4">
+            <a href="#inicio" class="hover:text-white hover:bg-gray-700 transition px-6 py-4 border-b border-gray-700" onclick="toggleMenu()">
+                <i class="fas fa-home menu-icon"></i>Inicio
+            </a>
+            <a href="#planes" class="hover:text-white hover:bg-gray-700 transition px-6 py-4 border-b border-gray-700" onclick="toggleMenu()">
+                <i class="fas fa-list menu-icon"></i>Planes
+            </a>
+            <a href="#beneficios" class="hover:text-white hover:bg-gray-700 transition px-6 py-4 border-b border-gray-700" onclick="toggleMenu()">
+                <i class="fas fa-star menu-icon"></i>Beneficios
+            </a>
+            <a href="#intercom-tv" class="text-white animate-color-switch hover:bg-gray-700 transition px-6 py-4 border-b border-gray-700 font-semibold" onclick="toggleMenu()">
+                <i class="fas fa-tv menu-icon"></i>App Intercon TV
+            </a>
+            <a href="#faq" class="hover:text-white hover:bg-gray-700 transition px-6 py-4 border-b border-gray-700" onclick="toggleMenu()">
+                <i class="fas fa-question-circle menu-icon"></i>Preguntas Frecuentes
+            </a>
+            <a href="#contacto" class="hover:text-white hover:bg-gray-700 transition px-6 py-4" onclick="toggleMenu()">
+                <i class="fas fa-envelope menu-icon"></i>Contacto
+            </a>
+            
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <section id="inicio" class="hero-image-container text-white text-center py-32" data-aos="fade-up">
+        <img src="images/carrusel_4.webp" alt="Hero background" class="background-image">
+
+        <div class="container mx-auto px-4">
+            <h1 class="text-4xl md:text-5xl font-bold mb-4">
+                <img src="images/blanco-01.webp" alt="Logo intercom" style="display:block; margin:0 auto; margin-top:-10px; max-height:200px; width:auto;">
+            </h1>
+            <h1 class="text-4xl md:text-5xl font-bold mb-2">
+                La Conexión que Mereces
+            </h1>
+            <p class="text-lg md:text-xl font-light mb-8">
+                Internet de alta velocidad que se ajusta a tus necesidades, <br>con soporte 24/7 y tecnología de punta.
+            </p>
+        </div>
+    </section>
+    
+
+    <!-- Seccion de Planes -->
+    <section id="planes" class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl md:text-4xl font-bold text-center mb-12" data-aos="fade-up">
+                Elige tu plan
+            </h2>
+
+            <div class="swiper testimonial-slider">
+                <div class="swiper-wrapper">
+                    <div class="swiper-slide flex justify-center">
+                        <div class="plan-card bg-gray-50 p-6 rounded-lg shadow-lg text-left w-full max-w-sm" data-aos="zoom-in" data-aos-delay="100">
+                            <h3 class="text-2xl font-semibold mb-2 text-center">Star</h3>
+                            <p class="text-gray-600 text-lg text-center">200 MEGAS</p>
+                            <h4 class="text-3xl font-bold text-orange-500 my-4 text-center">
+                                $22,40<sup>+IVA<br>mensual</sup>
+                            </h4>
+                            <ul class="text-gray-700 space-y-2 mb-6">
+                                <li><i class="fas fa-mobile-alt text-orange-500 mr-2"></i> 1 Mes gratis Intercom TV</li>
+                                <li><i class="fas fa-globe text-orange-500 mr-2"></i> Tecnología GPON</li>
+                                <li><i class="fas fa-video text-orange-500 mr-2"></i> +100 canales</li>
+                                <li><i class="fas fa-tools text-orange-500 mr-2"></i> Instalación gratis</li>
+                                <li><i class="fas fa-headset text-orange-500 mr-2"></i> Soporte técnico prioritario 24/7</li>
+                            </ul>
+                            <div class="flex justify-center">
+                                <a href="#contacto" class="bg-orange-500 text-white px-6 py-2 rounded-full font-semibold hover:bg-orange-600 transition whitespace-nowrap min-w-[160px] inline-block text-center">
+                                    Contratar ahora
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="swiper-slide flex justify-center">
+                        <div class="plan-card bg-gray-50 p-6 rounded-lg shadow-lg text-left w-full max-w-sm" data-aos="zoom-in" data-aos-delay="100">
+                            <h3 class="text-2xl font-semibold mb-2 text-center">Super</h3>
+                            <p class="text-gray-600 text-lg text-center">300 MEGAS</p>
+                            <h4 class="text-3xl font-bold text-orange-500 my-4 text-center">
+                                $22,40<sup>+IVA<br>mensual</sup>
+                            </h4>
+                            <ul class="text-gray-700 space-y-2 mb-6">
+                                <li><i class="fas fa-tachometer-alt text-orange-500 mr-2"></i> Velocidad simétrica</li>
+                                <li><i class="fas fa-globe text-orange-500 mr-2"></i> Tecnología GPON</li>
+                                <li><i class="fas fa-exchange-alt text-orange-500 mr-2"></i> Compartición 1:1</li>
+                                <li><i class="fas fa-tools text-orange-500 mr-2"></i> Instalación gratis</li>
+                                <li><i class="fas fa-headset text-orange-500 mr-2"></i> Soporte técnico prioritario 24/7</li>
+                            </ul>
+                            <div class="flex justify-center">
+                                <a href="#contacto" class="bg-orange-500 text-white px-6 py-2 rounded-full font-semibold hover:bg-orange-600 transition whitespace-nowrap min-w-[160px] inline-block text-center">
+                                    Contratar ahora
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="swiper-slide flex justify-center">
+                        <div class="plan-card bg-gray-50 p-6 rounded-lg shadow-lg text-left w-full max-w-sm" data-aos="zoom-in" data-aos-delay="200">
+                            <h3 class="text-2xl font-semibold mb-2 text-center">Expert</h3>
+                            <p class="text-gray-600 text-lg text-center">350 MEGAS</p>
+                            <h4 class="text-3xl font-bold text-orange-500 my-4 text-center">
+                                $28<sup>+IVA<br>mensual</sup>
+                            </h4>
+                            <ul class="text-gray-700 space-y-2 mb-6">
+                                <li><i class="fas fa-tachometer-alt text-orange-500 mr-2"></i> Velocidad simétrica</li>
+                                <li><i class="fas fa-globe text-orange-500 mr-2"></i> Tecnología GPON</li>
+                                <li><i class="fas fa-exchange-alt text-orange-500 mr-2"></i> Compartición 1:1</li>
+                                <li><i class="fas fa-tools text-orange-500 mr-2"></i> Instalación gratis</li>
+                                <li><i class="fas fa-headset text-orange-500 mr-2"></i> Soporte técnico prioritario 24/7</li>
+                            </ul>
+                            <div class="flex justify-center">
+                                <a href="#contacto" class="bg-orange-500 text-white px-6 py-2 rounded-full font-semibold hover:bg-orange-600 transition whitespace-nowrap min-w-[160px] inline-block text-center">
+                                    Contratar ahora
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="swiper-slide flex justify-center">
+                        <div class="plan-card bg-gray-50 p-6 rounded-lg shadow-lg text-left w-full max-w-sm" data-aos="zoom-in" data-aos-delay="200">
+                            <h3 class="text-2xl font-semibold mb-2 text-center">Super Expert</h3>
+                            <p class="text-gray-600 text-lg text-center">600 MEGAS</p>
+                            <h4 class="text-3xl font-bold text-orange-500 my-4 text-center">
+                                $44,80<sup>+IVA<br>mensual</sup>
+                            </h4>
+                            <ul class="text-gray-700 space-y-2 mb-6">
+                                <li><i class="fas fa-mobile-alt text-orange-500 mr-2"></i> Intercom TV 100% gratis</li>
+                                <li><i class="fas fa-globe text-orange-500 mr-2"></i> Tecnología GPON</li>
+                                <li><i class="fas fa-video text-orange-500 mr-2"></i> +100 canales</li>
+                                <li><i class="fas fa-tools text-orange-500 mr-2"></i> Instalación gratis</li>
+                                <li><i class="fas fa-headset text-orange-500 mr-2"></i> Soporte técnico prioritario 24/7</li>
+                            </ul>
+                            <div class="flex justify-center">
+                                <a href="#contacto" class="bg-orange-500 text-white px-6 py-2 rounded-full font-semibold hover:bg-orange-600 transition whitespace-nowrap min-w-[160px] inline-block text-center">
+                                    Contratar ahora
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="swiper-slide flex justify-center">
+                        <div class="plan-card bg-gray-50 p-6 rounded-lg shadow-lg text-left w-full max-w-sm" data-aos="zoom-in" data-aos-delay="100">
+                            <h3 class="text-2xl font-semibold mb-2 text-center">Star</h3>
+                            <p class="text-gray-600 text-lg text-center">200 MEGAS</p>
+                            <h4 class="text-3xl font-bold text-orange-500 my-4 text-center">
+                                $22,40<sup>+IVA<br>mensual</sup>
+                            </h4>
+                            <ul class="text-gray-700 space-y-2 mb-6">
+                                <li><i class="fas fa-mobile-alt text-orange-500 mr-2"></i> 1 Mes gratis Intercom TV</li>
+                                <li><i class="fas fa-globe text-orange-500 mr-2"></i> Tecnología GPON</li>
+                                <li><i class="fas fa-video text-orange-500 mr-2"></i> +100 canales</li>
+                                <li><i class="fas fa-tools text-orange-500 mr-2"></i> Instalación gratis</li>
+                                <li><i class="fas fa-headset text-orange-500 mr-2"></i> Soporte técnico prioritario 24/7</li>
+                            </ul>
+                            <div class="flex justify-center">
+                                <a href="#contacto" class="bg-orange-500 text-white px-6 py-2 rounded-full font-semibold hover:bg-orange-600 transition whitespace-nowrap min-w-[160px] inline-block text-center">
+                                    Contratar ahora
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="swiper-slide flex justify-center">
+                        <div class="plan-card bg-gray-50 p-6 rounded-lg shadow-lg text-left w-full max-w-sm" data-aos="zoom-in" data-aos-delay="100">
+                            <h3 class="text-2xl font-semibold mb-2 text-center">Super</h3>
+                            <p class="text-gray-600 text-lg text-center">300 MEGAS</p>
+                            <h4 class="text-3xl font-bold text-orange-500 my-4 text-center">
+                                $22,40<sup>+IVA<br>mensual</sup>
+                            </h4>
+                            <ul class="text-gray-700 space-y-2 mb-6">
+                                <li><i class="fas fa-tachometer-alt text-orange-500 mr-2"></i> Velocidad simétrica</li>
+                                <li><i class="fas fa-globe text-orange-500 mr-2"></i> Tecnología GPON</li>
+                                <li><i class="fas fa-exchange-alt text-orange-500 mr-2"></i> Compartición 1:1</li>
+                                <li><i class="fas fa-tools text-orange-500 mr-2"></i> Instalación gratis</li>
+                                <li><i class="fas fa-headset text-orange-500 mr-2"></i> Soporte técnico prioritario 24/7</li>
+                            </ul>
+                            <div class="flex justify-center">
+                                <a href="#contacto" class="bg-orange-500 text-white px-6 py-2 rounded-full font-semibold hover:bg-orange-600 transition whitespace-nowrap min-w-[160px] inline-block text-center">
+                                    Contratar ahora
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="swiper-slide flex justify-center">
+                        <div class="plan-card bg-gray-50 p-6 rounded-lg shadow-lg text-left w-full max-w-sm" data-aos="zoom-in" data-aos-delay="200">
+                            <h3 class="text-2xl font-semibold mb-2 text-center">Expert</h3>
+                            <p class="text-gray-600 text-lg text-center">350 MEGAS</p>
+                            <h4 class="text-3xl font-bold text-orange-500 my-4 text-center">
+                                $28<sup>+IVA<br>mensual</sup>
+                            </h4>
+                            <ul class="text-gray-700 space-y-2 mb-6">
+                                <li><i class="fas fa-tachometer-alt text-orange-500 mr-2"></i> Velocidad simétrica</li>
+                                <li><i class="fas fa-globe text-orange-500 mr-2"></i> Tecnología GPON</li>
+                                <li><i class="fas fa-exchange-alt text-orange-500 mr-2"></i> Compartición 1:1</li>
+                                <li><i class="fas fa-tools text-orange-500 mr-2"></i> Instalación gratis</li>
+                                <li><i class="fas fa-headset text-orange-500 mr-2"></i> Soporte técnico prioritario 24/7</li>
+                            </ul>
+                            <div class="flex justify-center">
+                                <a href="#contacto" class="bg-orange-500 text-white px-6 py-2 rounded-full font-semibold hover:bg-orange-600 transition whitespace-nowrap min-w-[160px] inline-block text-center">
+                                    Contratar ahora
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="swiper-slide flex justify-center">
+                        <div class="plan-card bg-gray-50 p-6 rounded-lg shadow-lg text-left w-full max-w-sm" data-aos="zoom-in" data-aos-delay="200">
+                            <h3 class="text-2xl font-semibold mb-2 text-center">Super Expert</h3>
+                            <p class="text-gray-600 text-lg text-center">600 MEGAS</p>
+                            <h4 class="text-3xl font-bold text-orange-500 my-4 text-center">
+                                $44,80<sup>+IVA<br>mensual</sup>
+                            </h4>
+                            <ul class="text-gray-700 space-y-2 mb-6">
+                                <li><i class="fas fa-mobile-alt text-orange-500 mr-2"></i> Intercom TV 100% gratis</li>
+                                <li><i class="fas fa-globe text-orange-500 mr-2"></i> Tecnología GPON</li>
+                                <li><i class="fas fa-video text-orange-500 mr-2"></i> +100 canales</li>
+                                <li><i class="fas fa-tools text-orange-500 mr-2"></i> Instalación gratis</li>
+                                <li><i class="fas fa-headset text-orange-500 mr-2"></i> Soporte técnico prioritario 24/7</li>
+                            </ul>
+                            <div class="flex justify-center">
+                                <a href="#contacto" class="bg-orange-500 text-white px-6 py-2 rounded-full font-semibold hover:bg-orange-600 transition whitespace-nowrap min-w-[160px] inline-block text-center">
+                                    Contratar ahora
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="swiper-pagination mt-3"></div>
+        </div>
+    </section>
+
+    <!-- Beneficios Section -->
+    <section id="beneficios" class="py-16 bg-gray-100">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl md:text-4xl font-bold text-center mb-12" data-aos="fade-up">Por qué elegir Intercom</h2>
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8 text-center">
+                <div data-aos="fade-up" data-aos-delay="100">
+                    <i class="fas fa-rocket text-5xl text-orange-500 mb-4"></i>
+                    <h4 class="text-xl font-semibold mb-2">Alta velocidad</h4>
+                    <p class="text-gray-600">Conexión estable y rápida para streaming, gaming y teletrabajo sin interrupciones.</p>
+                </div>
+                <div data-aos="fade-up" data-aos-delay="200">
+                    <i class="fas fa-check-circle text-5xl text-orange-500 mb-4"></i>
+                    <h4 class="text-xl font-semibold mb-2">Soporte 24/7</h4>
+                    <p class="text-gray-600">Asistencia técnica disponible en cualquier momento, incluso festivos.</p>
+                </div>
+                <div data-aos="fade-up" data-aos-delay="300">
+                    <i class="fas fa-wifi text-5xl text-orange-500 mb-4"></i>
+                    <h4 class="text-xl font-semibold mb-2">Tecnología de punta</h4>
+                    <p class="text-gray-600">Fibra óptica y routers Wi-Fi 6 para máxima cobertura y velocidad.</p>
+                </div>
+                <div data-aos="fade-up" data-aos-delay="400">
+                    <i class="fas fa-handshake text-5xl text-orange-500 mb-4"></i>
+                    <h4 class="text-xl font-semibold mb-2">Sin contratos forzosos</h4>
+                    <p class="text-gray-600">Libertad para cancelar cuando quieras, sin penalizaciones.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Intercom TV Section -->
+    <section id="intercom-tv" class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl md:text-4xl font-bold text-center text-gray-900 mb-12" data-aos="fade-up">
+                Descubre Intercom TV
+            </h2>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+                <div class="space-y-6 order-2 md:order-1" data-aos="fade-right">
+                    <div class="flex items-start gap-6 bg-gray-50 p-5 rounded-xl shadow hover:shadow-xl transition duration-300">
+                        <i class="fas fa-tv text-orange-500 text-3xl mt-1"></i>
+                        <div>
+                            <h5 class="text-lg font-semibold text-gray-900 mb-1"> TV en Vivo de Alta Calidad</h5>
+                            <p class="text-gray-600">Disfruta de la mejor experiencia de televisión en vivo con una transmisión fluida y optimizada.</p>
+                        </div>
+                    </div>
+
+                    <div class="flex items-start gap-6 bg-gray-50 p-5 rounded-xl shadow hover:shadow-xl transition duration-300">
+                        <i class="fas fa-th-large text-orange-500 text-3xl mt-1"></i>
+                        <div>
+                            <h5 class="text-lg font-semibold text-gray-900 mb-1">Más de 100 Canales</h5>
+                            <p class="text-gray-600">Accede a una amplia selección de canales nacionales e internacionales, perfectos para toda la familia.</p>
+                        </div>
+                    </div>
+
+                    <div class="flex items-start gap-6 bg-gray-50 p-5 rounded-xl shadow hover:shadow-xl transition duration-300">
+                        <i class="fas fa-mobile-alt text-orange-500 text-3xl mt-1"></i>
+                        <div>
+                            <h5 class="text-lg font-semibold text-gray-900 mb-1">Disponible en Múltiples Dispositivos</h5>
+                            <p class="text-gray-600">Compatible con iOS, Android, Smart TVs y tablets. Descarga la app gratis desde la App Store o Google Play.</p>
+                        </div>
+                    </div>
+
+                    <div class="flex items-start gap-6 bg-gray-50 p-5 rounded-xl shadow hover:shadow-xl transition duration-300">
+                        <i class="fas fa-bolt text-orange-500 text-3xl mt-1"></i>
+                        <div>
+                            <h5 class="text-lg font-semibold text-gray-900 mb-1">Reproducción Optimizada</h5>
+                            <p class="text-gray-600">Última actualización mejora la calidad de transmisión y reproducción de canales.</p>
+                        </div>
+                    </div>
+
+                    <div class="flex items-start gap-6 bg-gray-50 p-5 rounded-xl shadow hover:shadow-xl transition duration-300">
+                        <i class="fas fa-thumbs-up text-orange-500 text-3xl mt-1"></i>
+                        <div>
+                            <h5 class="text-lg font-semibold text-gray-900 mb-1">Fácil de Usar</h5>
+                            <p class="text-gray-600">Interfaz intuitiva para navegar y disfrutar de tus programas favoritos sin complicaciones.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="flex flex-col justify-center order-1 md:order-2" data-aos="fade-right">
+                    <div class="flex justify-center md:justify-end order-1 md:order-2">
+                        <img src="images/intercom_tv.webp" alt="Intercom TV" 
+                            style="width: 450px !important; height: auto !important;" class="rounded-xl object-contain">
+                    </div>
+                    <div class="flex justify-center gap-4 mt-6">
+                        <a href="https://play.google.com/store/apps/details?id=ec.intercom.mobile" target="_blank">
+                            <img src="images/Google_Play-Logo.wine.svg" alt="Google Play Store" 
+                                style="height: 150px !important;">
+                        </a>
+                        <a href="https://apps.apple.com/ec/app/intercom-tv/id1559719673" target="_blank">
+                            <img src="images/app_store.svg" alt="App Store" style="height: 150px !important;">
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Preguntas Frecuentes Section -->
+    <section id="faq" class="py-16 bg-gray-100 overflow-hidden">
+        <div class="container mx-auto px-4">
+            <!-- Título -->
+            <h2 class="text-3xl md:text-4xl font-bold text-center mb-12" data-aos="fade-up">
+            Preguntas Frecuentes
+            </h2>
+            <!-- Padre -->
+            <div class="flex justify-center">
+                <!-- Hijo -->
+                <div class="w-full max-w-6xl">
+                    <!-- Subhijo -->
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-10 items-start">
+                            <!-- Imagen -->
+                            <div class="flex justify-center md:justify-start" data-aos="fade-left" style="margin-top: 20px;">
+                                <img src="images/MASCOSDTA.webp" alt="Preguntas frecuentes" 
+                                    class="w-full h-full max-w-full rounded-xl object-contain">
+                            </div>
+                        <!-- Preguntas -->
+                        <div class="space-y-6" data-aos="fade-right">
+                            <div class="faq-item">
+                                <h5 class="text-xl font-semibold text-orange-500 cursor-pointer">
+                                    ¿Qué incluye la instalación?
+                                </h5>
+                                <p class="text-gray-600">
+                                    La instalación es gratuita e incluye la configuración del router y la conexión de fibra óptica en tu hogar o empresa.
+                                </p>
+                            </div>
+
+                            <div class="faq-item">
+                                <h5 class="text-xl font-semibold text-orange-500 cursor-pointer">
+                                    ¿Hay contratos forzosos?
+                                </h5>
+                                <p class="text-gray-600">
+                                    No, en Intercom puedes cancelar tu plan en cualquier momento sin penalizaciones.
+                                </p>
+                            </div>
+
+                            <div class="faq-item">
+                                <h5 class="text-xl font-semibold text-orange-500 cursor-pointer">
+                                    ¿Qué tan rápido es el soporte técnico?
+                                </h5>
+                                <p class="text-gray-600">
+                                    Nuestro equipo está disponible 24/7, con un tiempo de respuesta promedio de 5 minutos.
+                                </p>
+                            </div>
+
+                            <!-- <div class="faq-item">
+                                <h5 class="text-xl font-semibold text-orange-500 cursor-pointer">
+                                    ¿Puedo cambiar de plan?
+                                </h5>
+                                <p class="text-gray-600">
+                                    Sí, puedes cambiar de plan en cualquier momento sin costo adicional.
+                                </p>
+                            </div> -->
+
+                            <div class="faq-item">
+                                <h5 class="text-xl font-semibold text-orange-500 cursor-pointer">
+                                    ¿Ofrecen servicios para empresas?
+                                </h5>
+                                <p class="text-gray-600">
+                                    Sí, tenemos planes empresariales con IP fija, ancho de banda dedicado y soporte prioritario.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- /Subhijo -->
+                </div>
+                <!-- /Hijo -->
+            </div>
+            <!-- /Padre -->
+        </div>
+    </section>
+
+
+    <!-- Formulario de Contacto y Mapa -->
+    <section id="contacto" class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl md:text-4xl font-bold text-center mb-12" data-aos="fade-up">Contáctanos</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <!-- WhatsApp Contacto (Izquierda) -->
+                <div data-aos="fade-up" data-aos-delay="100">
+                    <div class="max-w-lg mx-auto">
+                        <h3 class="text-xl font-semibold mb-4">¡Contáctanos por WhatsApp!</h3>
+                        <p class="text-gray-600 mb-6">Habla con nuestro equipo ahora mismo para consultar sobre nuestros planes o resolver cualquier duda. Haz clic en el botón para iniciar una conversación.</p>
+                        <div class="grid grid-cols-1 gap-6">
+                            <div>
+                                <label for="nombre" class="block text-gray-700 font-medium">Nombre y Apellido</label>
+                                <input type="text" 
+                                    id="nombre" 
+                                    name="nombre" 
+                                    class="w-full mt-2 p-3 border rounded-lg focus:outline-none focus:ring-2 focus:ring-orange-500" 
+                                    placeholder="Ingresa tu nombre">
+                            </div>
+                            <div>
+                                <label for="plan" class="block text-gray-700 font-medium">Plan de interés</label>
+                                <select id="plan" name="plan" class="w-full mt-2 p-3 border rounded-lg focus:outline-none focus:ring-2 focus:ring-orange-500">
+                                    <option value="star">Star - 200 MEGAS + 1 Mes Gratis Intercom TV + Instalación Gratis</option>
+                                    <option value="super">Super - 300 MEGAS + Instalación Gratis</option>
+                                    <option value="expert">Expert - 350 MEGAS + Instalación Gratis</option>
+                                    <option value="super expert">Super Expert - 600 MEGAS + Intercom TV +  Instalación Gratis</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="text-center mt-6">
+                            <a id="whatsapp-btn" href="#" class="bg-green-500 text-white px-8 py-3 rounded-full font-semibold hover:bg-green-600 transition">Contactar por WhatsApp</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Mapa (Derecha) -->
+                <div data-aos="fade-up" data-aos-delay="200">
+                    <h3 class="text-xl font-semibold mb-4 text-center md:text-left">Nuestra ubicación</h3>
+                    <iframe class="map-iframe" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1993.5227453366956!2d-79.59689175649338!3d-2.1362290744895263!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x902d478d33ab1dbb%3A0xe0af94a8a83bc2ab!2sGRUPO%20INTERCOM%20MILAGRO!5e0!3m2!1ses!2sec!4v1756780335528!5m2!1ses!2sec" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div>
+                    <img src="images/interzum-01.webp" alt="Interzun">
+                <h4 class="text-xl font-bold mb-4 text-center">
+                    INTERCOM<span class="text-lg font-normal"> Interzun</span>
+                </h4>
+                
+                <p class="text-gray-400 text-center">Tu proveedor de internet de confianza, con tecnología de punta y soporte 24/7.</p>
+            </div>
+                <div>
+                    <h4 class="text-xl font-bold mb-4">Enlaces útiles</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#planes" class="text-orange-500 hover:underline">Planes</a></li>
+                        <li><a href="#beneficios" class="text-orange-500 hover:underline">Beneficios</a></li>
+                        <li><a href="#faq" class="text-orange-500 hover:underline">Preguntas Frecuentes</a></li>
+                        <li><a href="#contacto" class="text-orange-500 hover:underline">Contacto</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-xl font-bold mb-4">Contáctanos</h4>
+                    <p class="text-gray-400">Email: <a href="mailto:soporte@Intercom.com" class="text-orange-500 hover:underline">soporte@Intercom.com</a></p>
+                    <p class="text-gray-400">Teléfono: +123 456 7890</p>
+                    <div class="flex space-x-4 mt-4">
+                        <a href="#" class="text-orange-500 hover:text-orange-600"><i class="fab fa-facebook-f text-2xl"></i></a>
+                        <a href="#" class="text-orange-500 hover:text-orange-600"><i class="fab fa-x-twitter text-2xl"></i></a>
+                        <a href="#" class="text-orange-500 hover:text-orange-600"><i class="fab fa-instagram text-2xl"></i></a>
+                        <a href="#" class="text-orange-500 hover:text-orange-600"><i class="fab fa-whatsapp text-2xl"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="text-center mt-8 text-gray-400">
+                <p>&copy; 2025 Interzun. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+    <!-- Mini Banner de Cookies -->
+    <div id="cookie-banner">
+        <!-- Botón para cerrar el banner -->
+        <button id="close-banner">&times;</button>
+
+        <h3>Configuración de Cookies</h3>
+        <p>
+            Usamos cookies para mejorar tu experiencia. Consulta nuestras 
+            <a href="#" id="cookies-link">políticas de cookies</a>.
+        </p>
+        
+        <div class="button-container">
+            <button id="accept-cookies">Aceptar</button>
+            <button id="reject-cookies">Rechazar</button>
+        </div>
+    </div>
+
+    <div id="cookie-modal">
+        <div class="modal-content">
+            <button id="close-modal">&times;</button>
+            <h2 style="color:#1f2937; font-size: 20px; margin-bottom: 15px;">Política de Cookies</h2>
+            <p style="font-size: 14px; line-height: 1.5; color:#374151;">
+                En <strong>Interzun</strong> utilizamos cookies para mejorar tu experiencia de navegación, analizar el tráfico 
+                y personalizar el contenido. Las cookies nos permiten recordar tus preferencias y ofrecerte 
+                servicios adaptados a tus necesidades, como soporte, seguimiento de planes contratados y acceso 
+                a tu perfil.
+            </p>
+            <ul style="font-size: 14px; line-height: 1.5; color:#374151; padding-left: 20px; margin-top: 10px;">
+                <li><strong>Cookies esenciales:</strong> necesarias para el funcionamiento básico del sitio, como 
+                    carga de secciones y la gestión de tus servicios contratados.
+                </li>
+                <li><strong>Cookies de rendimiento:</strong> nos ayudan a entender cómo usas la web para mejorar 
+                    nuestros servicios y la velocidad de la página.
+                </li>
+                <li><strong>Cookies de personalización:</strong> recuerdan tus preferencias de idioma, configuración 
+                    de usuario y notificaciones.
+                </li>
+                <li><strong>Cookies de terceros:</strong> pueden ser usadas por servicios externos como análisis de visitas, 
+                    publicidad o chat de asistencia.
+                </li>
+            </ul>
+            <p style="font-size: 14px; line-height: 1.5; color:#374151; margin-top:10px;">
+                Puedes gestionar tus preferencias de cookies en cualquier momento desde la configuración. 
+                Para más información, contáctanos en <a style="color:#f97316;">info@interzun.com</a>.
+            </p>
+        </div>
+    </div>
+    
+    <!-- Boton de scroll -->
+    <button class="button" onclick="scrollToTop()">
+        <svg class="svgIcon" viewBox="0 0 384 512">
+            <path d="M214.6 41.4c-12.5-12.5-32.8-12.5-45.3 0l-160 160c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0L160 141.2V448c0 17.7 14.3 32 32 32s32-14.3 32-32V141.2L329.4 246.6c12.5 12.5 32.8 12.5 45.3 0s12.5-32.8 0-45.3l-160-160z"></path>
+        </svg>
+    </button>
+    <!-- Chatbot Button -->
+    <div id="chatbot-button">
+        <i class="fas fa-comment-dots fa-2x"></i>
+    </div>
+
+    <!-- Chatbot Modal -->
+    <div id="chatbot-modal">
+        <div class="modal-header">
+            <img src="images/bot.webp" alt="">
+            <span>INTERZUN ASSISTANT</span>
+            <button id="close-chatbot">&times;</button>
+        </div>
+        <div class="modal-body">
+            <div class="question-list" id="question-list-modal"></div>
+        </div>
+        <div class="modal-footer">
+            <input type="text" id="chat-input" placeholder="Escribe tu mensaje..." disabled>
+            <button id="send-message" disabled>Enviar</button>
+        </div>
+    </div>
+    <!-- Boton de whatsapp -->
+    <a href="https://wa.me/593990818133" class="btn-whatsapp">
+        <img src="images/icon-whatsapp.svg" alt="Contacto por whatsapp">
+    </a>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.js"></script>
+    <script src="./script.JS"></script>
+</body>
+</html>
